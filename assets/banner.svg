@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <rect width="1200" height="400" fill="#0B1220"/>
+  <rect x="0" y="160" width="1200" height="4" fill="#2563EB"/>
+  <text x="600" y="220" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="96" font-weight="800" fill="#F8FAFC" text-anchor="middle" letter-spacing="2">Pujo Setyo</text>
+  <text x="600" y="275" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="28" fill="#94A3B8" text-anchor="middle" letter-spacing="1">Full-stack engineer · Laravel · Flutter</text>
+</svg>
