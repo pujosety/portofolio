@@ -1,4 +1,12 @@
-# Pujo Setyo
+# portofolio
+
+![License](https://img.shields.io/badge/License-MIT-green)
+
+Personal developer portfolio built with Laravel, Flutter, modern web standards, clean UI, and project showcases. Fast, minimal, and production-focused.
+
+---
+
+ Pujo Setyo
 
 <div align="center">
   <img src="assets/banner.svg" alt="Portfolio banner" />
