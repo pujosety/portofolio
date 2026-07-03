@@ -1,6 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
-  <rect width="1200" height="400" fill="#0B1220"/>
-  <rect x="0" y="160" width="1200" height="4" fill="#2563EB"/>
-  <text x="600" y="220" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="96" font-weight="800" fill="#F8FAFC" text-anchor="middle" letter-spacing="2">Pujo Setyo</text>
-  <text x="600" y="275" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="28" fill="#94A3B8" text-anchor="middle" letter-spacing="1">Full-stack engineer · Laravel · Flutter</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="260" width="1200" height="4" fill="url(#line)"/>
+  <text x="600" y="340" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="120" font-weight="800" fill="#F8FAFC" text-anchor="middle">Pujo Setyo</text>
+  <text x="600" y="430" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="36" fill="#94A3B8" text-anchor="middle">Full-stack engineer · Laravel · Flutter · Open Source</text>
+  <circle cx="1200" cy="630" r="240" fill="#2563EB" opacity="0.08"/>
+  <circle cx="0" cy="0" r="180" fill="#2563EB" opacity="0.06"/>
 </svg>
