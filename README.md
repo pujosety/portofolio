@@ -1,14 +1,19 @@
 # Pujo Setyo
 
-> Full-stack engineer focused on Laravel, Flutter, and clean architecture.
-
-<p align="center">
-  <img src="assets/banner.png" alt="banner" />
-</p>
+<div align="center">
+  <img src="assets/banner.svg" alt="Portfolio banner" />
+</div>
 
 ## About
 
-I build production-ready backends and apps with clean architecture, real workflows, and open-source-first thinking.
+Engineer who builds production-ready Laravel backends, Flutter apps, and clean, modular web experiences. I prefer clear architecture, real workflows, and tools that other developers can actually use without hunting through docs.
+
+## What I Do
+
+- Laravel + Flutter project design and implementation
+- Backend API and admin workflow architecture
+- Mobile app development with testable structure
+- Documentation, CI/CD, and deployment-ready setup
 
 ## Tech Stack
 
@@ -19,47 +24,28 @@ I build production-ready backends and apps with clean architecture, real workflo
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![GitHub%20Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
-## Open Source
+## Featured Projects
 
 | Project | Description |
 |---|---|
-| [AttendanceKit](https://github.com/pujosety/AttendanceKit-Open-Source-Attendance-Management-Starter) | Laravel + Flutter attendance management starter |
-| community-membership | Role-based membership app |
-| flutter-ui-components | Reusable Flutter UI components |
-| laravel-api-starter | Clean Laravel API starter |
-| flutter-starter | Flutter app template |
-| portfolio-website | Personal portfolio site |
+| [AttendanceKit](https://github.com/pujosety/AttendanceKit-Open-Source-Attendance-Management-Starter) | Laravel + Flutter attendance starter with GPS, camera, reports, leave, and REST API |
+| [Community Membership](https://github.com/pujosety/Community-Membership-Open-Source-Membership-Platform-Starter) | Membership platform with digital cards, events, chapters, QR verification, and social feed |
+| [maskot-gwk](https://github.com/pujosety/maskot-gwk) | Playful 2D mascot toolkit and mini game starter |
+| [portofolio](https://github.com/pujosety/portofolio) | This portfolio project |
 
-## Featured
+## Principles
 
-- Open-source first, MIT licensed.
-- Clean architecture with modular structure.
-- CI/CD ready with GitHub Actions.
-
-## GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=pujosety&show_icons=true&hide_title=true" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pujosety" />
-</p>
-
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=pujosety" />
-</p>
+- shipped quality over feature count
+- clean architecture over clever tricks
+- docs, tests, and automation over quick hacks
 
 ## Contact
 
 - Email: pujosetyo16@gmail.com
 - GitHub: [@pujosety](https://github.com/pujosety)
 
-## Roadmap
+## License
 
-- Publish 1 high-quality open-source repo per day.
-- Maintain CI, docs, and releases for every repo.
-- Build reusable Flutter UI set with broad test coverage.
-- Ship backend starters with Docker, Postman, and ERD.
+MIT
